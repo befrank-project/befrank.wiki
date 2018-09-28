@@ -84,16 +84,16 @@ systemctl status befrankd.service
 ```
 ● befrankd.service - befrankd
    Loaded: loaded (/etc/systemd/system/befrankd.service; enabled; vendor preset: enabled)
-   Active: active (running) since Sun 2018-01-07 10:44:28 EET; 48min ago
-     Docs: http://befrank.io
+   Active: active (running) since Sun 2018-9-23 10:44:28 CET; 48min ago
+     Docs: http://getfrank.be
  Main PID: 14788 (befrankd)
    CGroup: /system.slice/befrankd.service
-           └─14788 /opt/befrank/befrankd --data-dir=/opt/befrank/.befrank --log-file=/var/log/befrankd --restricted-rpc --rpc-bi
+           └─14788 /opt/befrank/befrankd --data-dir=/opt/befrank/.befrank --log-file=/var/log/befrankd --restricted-rpc --rpc-bind-ip=0.0.0.0
 lines 1-7/7 (END)
 ```
 
 And check your befrank masternode from browser:
-http://YOUR.befrank.NODE.IP:18322/getinfo
+http://localhost:18322/getinfo
 
 You should see something like
 
