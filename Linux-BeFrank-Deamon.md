@@ -8,7 +8,7 @@ On this page you will find description how to run befrankd with JSON PRC as linu
 wget https://github.com/befrank-project/befrank/releases/download/befrank.1.0.0_linux_x86_64.zip
 ```
 
-2. Unpack it to directory _/opt/befrank/_:
+2. Unpack it to directory ``/opt/befrank/``:
 
 ```
 sudo mkdir /opt/befrank/
@@ -43,10 +43,11 @@ sudo -u befrank /opt/befrank/befrankd --data-dir=/opt/befrank/.befrank --log-fil
 If you are facing errors, you could run the befrank node with debug:
 ```
 sudo -u befrank /opt/befrank/befrankd --restricted-rpc --enable-cors=*  --enable-blockchain-indexes --rpc-bind-ip=0.0.0.0 --rpc-bind-port=18322 --log-level=4 
+````
 
 Stop it via entering `exit` inside daemon session.
 
-6. To autostart _befrankd_ daemon, we need to create service file in _/etc/systemd/system_:
+6. To autostart _befrankd_ daemon, we need to create service file in ``/etc/systemd/system:``
 
 ```
 nano /etc/systemd/system/befrankd.service
