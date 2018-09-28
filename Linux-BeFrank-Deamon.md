@@ -6,6 +6,7 @@ On this page you will find description how to run befrankd with JSON PRC as linu
 
 ```
 wget https://github.com/befrank-project/befrank/releases/download/befrank.1.0.0_linux_x86_64.zip
+```
 
 2. Unpack it to directory _/opt/befrank/_:
 
